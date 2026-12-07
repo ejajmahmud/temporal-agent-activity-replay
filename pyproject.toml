@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "temporal-agent-activity-replay"
+version = "0.1.0"
+description = "Verifies deterministic replay of recorded long-running agent execution histories against candidate activity sequences, pinpointing clock, RNG, and tool-order divergence"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+temporal-agent-activity-replay = "temporal_agent_activity_replay.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["temporal_agent_activity_replay*"]
